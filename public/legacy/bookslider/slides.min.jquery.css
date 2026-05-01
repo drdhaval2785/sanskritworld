@@ -1,0 +1,25 @@
+div.brandslider{ width:745px; position:relative; clear:both; }
+div.brandslider .slides_container{  display:none; padding:0px 0px; width:665px; margin:0px 40px; }
+div.brandslider .slides_container div { width:745px; display:block; }
+div.brandslider .slides_container div ul { margin:0px; padding:0px; list-style:none; }
+div.brandslider .slides_container div ul li { display:inline; float:left; margin:0px 20px 0px 0px;}
+div.brandslider .prev{ background:url(../images/slidericon.jpg) no-repeat left top!important; width:19px; height:18px; position:absolute; left:10px; top:45%; text-indent:-9999px; }
+div.brandslider .next{ background:url(../images/slidericonrht.jpg) no-repeat left top!important; width:19px; height:18px; position:absolute; right:10px; top:45%; text-indent:-9999px;}
+
+
+.pagination li { float:left; margin:0 3px; list-style:none; }
+.pagination li a { display:block; width:13px; height:0; padding-top:13px; float:left; overflow:hidden; }
+.pagination li.current a { background-position:0 -13px; }
+.loading{ display:none; }
+span.text_1{ font-size:70%; color:#9f9f9f; float:left; padding-left:5px; }
+.prev,.next,.prev_disabled,.next_disabled { background:url("../images/common_sprite.png") no-repeat; font-size:0px; }
+.pagination li a { background:url(../images/arrowicon.png) no-repeat; font-size:0px; }
+
+
+div.review_slider { width:745px; position:relative; clear:both; }
+div.review_slider .slides_container{  display:none; padding:0px 0px; width:665px; margin:0px 40px; }
+div.review_slider .slides_container div { width:745px; display:block; }
+div.review_slider .slides_container div ul { margin:0px; padding:0px; list-style:none; }
+div.review_slider .slides_container div ul li { display:inline; float:left; margin:0px 20px 0px 0px;}
+div.review_slider .prev{ background:url(../images/slidericon.jpg) no-repeat left top!important; width:19px; height:18px; position:absolute; left:10px; top:45%; text-indent:-9999px; }
+div.review_slider .next{ background:url(../images/slidericonrht.jpg) no-repeat left top!important; width:19px; height:18px; position:absolute; right:10px; top:45%; text-indent:-9999px;}

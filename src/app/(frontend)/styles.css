@@ -1,0 +1,9 @@
+/* Shell body override — legacy CSS expects bare body. No resets here. */
+body { margin: 0; padding: 0; }
+
+/* Fallback: if the slider JS fails to initialize, ensure slider containers and
+   thumbnails are still visible rather than hidden by the legacy CSS default. */
+div.brandslider .slides_container,
+div.review_slider .slides_container { display: block !important; }
+div.brandslider .slides_container > div,
+div.review_slider .slides_container > div { display: inline-block; width: 745px; }

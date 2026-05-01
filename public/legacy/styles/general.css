@@ -1,0 +1,224 @@
+/* general css */
+
+/* Table css*/
+.tbl-list {
+	margin-left:auto;
+	margin-right:auto;
+	width:100%;
+	cursor: pointer;
+}
+
+.tbl-list tr:hover {
+	/*background-color:#AA1023;*/
+}
+
+.tbl-list td {
+    border-bottom: 1px solid #AA1023;
+    border-right: 1px solid #AA1023;
+    color: #000000;
+    font-size: 12px;
+    padding: 7px 0 0 10px;
+}
+.tbl-list th {
+    background: none repeat scroll 0 0 #AA1023;
+    border-bottom: 1px solid #AA1023;
+    border-right: 1px solid #AA1023;
+    border-top: 1px solid #AA1023;
+    color: #EFEFEF;        
+    padding: 7px 0 0 10px;	
+}
+.tbl-list .first {
+    border-left: 1px solid #AA1023;
+}
+.selected {
+    background: none repeat scroll 0 0 #F9E8EB;
+}
+
+
+/* Inline element css*/
+
+.inline-left { clear: both; }
+.inline-left ul { list-style-type:none; margin:0; padding:0; }
+.inline-left ul li { display:inline; float:left; padding:7px; margin:0; }
+
+.inline-right { clear: both; } 
+.inline-right ul { list-style-type:none; margin:0; padding:0; }
+.inline-right ul li { display:inline; float:right; padding:7px; margin:0; }
+
+/* Button css*/
+.btn-submit{
+	background: none repeat scroll 0 0 #AA1023;    
+    border: 1px solid #AA1023;
+    border-radius: 3px;
+    color: #EFEFEF;
+    cursor: pointer;        
+    padding: 7px;    	
+}
+.btn-black{
+	background: none repeat scroll 0 0 #2C2F34;    
+    border: 1px solid #AA1023;
+    border-radius: 3px;
+    color: #EFEFEF;
+    cursor: pointer;        
+    padding: 7px;	
+}
+
+
+/* form element css*/
+.form-textbox {
+   	background-color:#F9E8EB;    
+    border: 1px solid #AA1023;
+    border-radius: 3px;       
+    padding: 7px;
+	width:auto;
+	min-width:300px;
+}
+
+.form-selectbox {
+   	background-color:#F9E8EB;    
+    border: 1px solid #AA1023;
+    border-radius: 3px;       
+    padding: 7px;
+	width:auto;
+}
+
+
+/* Pagination [Start]*/
+.paginationControl {
+    clear: both;
+    color: #AA1023;
+    display: block;
+    font-family: Arial,Helvetica,sans-serif;
+    font-size: 12px;
+    font-weight: normal;
+    height: 22px;
+    line-height: 21px;
+    padding-top: 3px;
+    text-align: left;
+}
+.paginationControl a {
+    background-color: #F9E8EB;
+    border: 1px solid #AA1023;
+    color: #AA1023;
+    font-weight: normal;
+    margin-left: 10px;
+    padding: 2px 7px;
+    text-decoration: none;
+    width: 22px;
+}
+.paginationControl a:hover {
+    background-color: #F9E8EB;
+    border: 1px solid #AA1023;
+    color: #AA1023;
+}
+.paginationControl .active {
+    background-color: #F9E8EB;
+    border: 1px solid #F9E8EB;
+    color: #AA1023;
+    cursor: default;
+    margin-left: 10px;
+    padding: 2px 7px;
+    text-decoration: none;
+}
+.paginationControl a.prev, a.next {
+    background-color: #F9E8EB;
+    border: 1px solid #AA1023;
+    color: #AA1023;
+    font-weight: normal;
+    margin-left: 10px;
+    padding: 2px 7px;
+    text-decoration: none;
+    width: 22px;
+}
+.paginationControl span.prev, span.next {
+    background-color: #F9E8EB;
+    border: 1px solid #F9E8EB;
+    color: #AA1023;
+    font-weight: normal;
+    margin-left: 10px;
+    padding: 2px 7px;
+    text-decoration: none;
+    width: 22px;
+}
+/* Pagination [End]*/
+
+
+/*form layout*/
+
+.box-col-1 {
+    float: left;
+    margin: 30px 0 0;    
+    width: 600px;
+}
+.box-col-1-title {    
+    /*margin: 0 0 25px;*/
+    width: 363px;
+}
+.box-mini-col-a {
+	 color: #C61633;
+    float: left;
+    font-weight: bold;
+    height: 40px;
+    width: 200px;
+	
+}
+.box-mini-col-b {
+     color: #000000;
+    float: left;
+    height: 40px;
+    width: 280px;
+}
+.clr {
+    clear: both;
+    height: 0;
+}
+.box-2-btn {
+    height: 55px;
+    margin: 20px 10px;
+    width: 140px;
+}
+.box-col-2 {
+    float: left;
+    margin: 30px 0 0 20px;
+    min-height: 500px;
+    width: 160px;
+}
+.box-2 {    
+    border: 1px solid #C61633;
+    border-radius: 3px;
+    float: left;
+    margin: 0 0 20px;
+    padding: 20px 0 10px 10px;
+    position: relative;
+    width: 141px;    
+}
+.box-2-btn {
+    height: 55px;
+    margin: auto;
+    width: 140px;
+}
+/*form layout*/
+
+
+/*Message layout*/
+.error {			
+	background: #F9E8EB center no-repeat;
+	color: #AA1023;
+	padding: 5px 20px 5px 3px;
+	border-top: 1px solid #AA1023;
+	border-bottom: 1px solid #AA1023;
+	text-align: left;
+	margin: 20px 5px 20px 0px;	
+}
+
+.confirm{
+	background: #F9E8EB center no-repeat;
+	color: #AA1023;
+	padding: 5px 20px 5px 3px;
+	border-top: 1px solid #AA1023;
+	border-bottom: 1px solid #AA1023;
+	text-align: left;
+	margin: 20px 5px 20px 0px;
+}
+
+/*Message layout*/

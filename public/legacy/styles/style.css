@@ -1,0 +1,377 @@
+﻿@charset "utf-8";
+/* CSS Document */
+
+body {
+	margin:0px;
+	padding:0px;
+	font-family:Verdana, Geneva, sans-serif;
+	color:#101318;
+	font-size:13px;
+	background:url(../images/body_bg.jpg)repeat;
+}
+ol, ul {
+	list-style:none;
+	margin:0px;
+	padding:0px;
+}
+a {
+	text-decoration:none;
+}
+a:hover {
+	text-decoration:underline;
+}
+input {
+	outline:none;
+	border:none;
+}
+h1, h2, h3, div, td, table {
+	margin:0px;
+	padding:0px;
+}
+img {
+	border:none;
+}
+header {
+	width:100%;
+	float:left;
+	height:115px;
+	background:url(../images/hdr_bg.jpg) repeat-x;
+}
+.wrapper {
+	width:1024px;
+	margin:0 auto;
+}
+header .logo {
+	width:345px;
+	float:left;
+}
+header .tool {
+	width:350px;
+	float:left;
+	text-align:center;
+	font-size:20px;
+	color:#fff;
+	padding:44px 0 0 0;
+	text-transform:uppercase;
+}
+
+header .top {
+	width:300px;
+	float:right;
+	height:auto;
+	background:#d20724;
+	margin:15px 0 0 0;
+	padding:3px;
+}
+header .top ul {
+	width:298px;
+	float:left;
+	margin:0px;
+	padding:0px;
+	background:#9e0116;
+	border:solid 1px #74101c;
+	border-radius:3px;
+}
+header .top ul li {
+	float:left;
+	margin:0px;
+	padding:4px 0 0 0;
+	list-style:none;
+}
+header .top ul li img {
+	border:solid 1px #810211;
+}
+header .top ul li.name {
+	background:url(../images/arrow.jpg) right no-repeat;
+	color:#fff;
+	padding:0px 15px 5px 5px;
+	margin:0 10px 0 0;
+	width:220px;
+	font-size:11px;
+	float:right;
+}
+
+#user-box p {
+	margin:0;
+}
+#user-box a {
+	color:#f2fb08;
+	text-decoration:underline;
+}
+#user-box a:hover {
+	color:#ffffff;
+}
+
+.bodyOuter {
+	width:100%;
+	float:left;	
+	border-top:solid 1px #000;
+}
+.bodySection {
+	width:976px;
+	margin:0 auto;
+	background:#efefef;
+	border-left:solid 4px #bfbfbf;
+	border-right:solid 4px #bfbfbf;
+	box-shadow: 0px 0px 8px #000;
+	padding:20px;
+	overflow:hidden;
+}
+nav {
+	width:975px;
+	float:left;
+	height:43px;
+	padding:5px 0 0 0;
+	background:url(../images/nav_bg.jpg)repeat;
+}
+nav ul {
+	margin:0px;
+	padding:0px;
+}
+nav ul li {
+	float:right;
+	list-style:none;
+	margin:0px;
+	padding:0px;
+	background:url(../images/nav_line.png) left top no-repeat;
+	position:relative;
+}
+nav ul li a {
+	float:right;
+	font-size:13px;
+	text-transform:uppercase;
+	color:#101318;
+	text-decoration:none;
+	height:33px;
+	margin:0px;
+	padding:10px 20px 0 45px;
+}
+nav ul li a span {
+	padding:0 15px 0 0;
+	background:url(../images/nav_arrow.png) right no-repeat;
+}
+nav ul li a.map {
+	background:url(../images/map.png) 15px 13px no-repeat;
+}
+nav ul li a.post {
+	background:url(../images/post.png) 15px 11px no-repeat;
+}
+nav ul li a.marker {
+	background:url(../images/marker.png) 15px 11px no-repeat;
+}
+nav ul li a.admin {
+	background:url(../images/admin.png) 15px 9px no-repeat;
+}
+nav ul li a.car {
+	background:url(../images/car.png) 15px 11px no-repeat;
+}
+nav ul li a:hover {
+	text-decoration:none;
+	color:#aa1023;
+}
+nav ul li ul {
+	margin:0;
+	padding:1px;
+	border:solid 1px #bfbfbf;
+	position:absolute;
+	z-index:101;
+	top:37px;
+	left:-25px;
+	display:none;
+	background:#fff;
+}
+nav ul li:hover ul {
+	display:block;
+}
+nav ul li ul li {
+	width:100%;
+	height:42px;
+	background:url(../images/drop_down_bg.jpg) repeat-x !important;
+	list-style:none;
+	float:left;
+}
+nav ul li ul li a {
+	display: block;
+	float: left;
+	height:37px;
+	color:#767676;
+	padding:10px 0 0 10px;
+	width: 175px;
+	text-align: left;
+	text-transform:inherit;
+}
+nav ul li ul li a.auto1 {
+	background:url(../images/auto.jpg) right no-repeat !important;
+}
+nav ul li ul li a.auto {
+	background:url(../images/auto2.jpg) right no-repeat !important;
+}
+nav ul li ul li a.suv {
+	background:url(../images/suv_car.jpg) right no-repeat !important;
+}
+nav ul li ul li a.pickup {
+	background:url(../images/pickup.jpg) right no-repeat !important;
+}
+nav ul li ul li a:hover {
+	color:#fff;
+	background:#aa1023;	
+}
+
+.content-subfilter {
+	width:967px;
+	float:left;
+	padding:0 4px;
+	background:url(../images/bdy_bg.jpg) repeat-y;
+}
+.subfilter {
+	width:967px;
+	float:left;
+	background:#e6e6e6;
+	padding:5px 0;
+	border-bottom:solid 1px #fff;
+}
+.subfilter ul {
+	margin:0px;
+	padding:0px;
+}
+.subfilter ul li {
+	float:right;
+	margin:0px;
+	padding:5px 8px 0 8px;
+}
+
+.subfilter .element {
+	padding:5px;	
+	border:solid 1px #BFBFBF;
+	color:#AA1023;
+	background:#E6E6E6;	
+}
+.chart-type {
+	float:left;
+	display:inline;
+	padding:5px;
+}
+
+.content {
+	width:967px;
+	float:left;
+	min-height:555px;
+	padding:0 4px;
+	background:url(../images/bdy_bg.jpg) repeat-y;
+}
+.bodyLeft {
+	width:162px;
+	float:left;
+}
+.bodyRight {
+	width:795px;
+	float:right;
+	margin-right: 5px;
+}
+.bodyLeft ul {
+	margin:0px;
+	padding:0px;
+}
+.bodyLeft ul li {
+	margin:0px;
+	padding:0px;
+	list-style:none;
+}
+.bodyLeft ul li a {
+	width:132px;
+	float:left;
+	height:40px;
+	font-size:13px;
+	text-decoration:none;
+	text-transform:uppercase;
+	color:#101318;
+	margin:0px;
+	padding:15px 0 0 30px;
+	background:url(../images/left_bg.gif) repeat-x;
+}
+.bodyLeft ul li a:hover, .bodyLeft ul li.active a {
+	background:url(../images/left_bg_hover.gif) right no-repeat #aa1023;
+	color:#fff;
+}
+
+footer {
+	width:100%;
+	float:left;
+	background:none !important;
+	border:none !important;
+}
+#footer {
+	background:#c61633;
+	height:59px;
+	padding:20px 0 0 0;
+	font-size:12px;
+	text-align:center;
+	color:#ffffff;
+	border-top:1px solid #ffffff;
+}
+
+/*Login form*/
+.login-box {
+	background:#EFEFEF;
+	width: 491px;
+	margin: 0px auto 50px auto;
+	-moz-border-radius: 10px;
+	-webkit-border-radius: 10px;
+	border-radius: 10px;
+	behavior: url('../styles/ie-css3.htc');	
+	padding:20px 20px 20px 20px;
+}
+.login-box fieldset {
+	border: 1px solid #000000;
+	color:#000000;
+}
+.login-box legend {
+	font-size:24px;
+	color:#c61633;
+	margin:0 10px 0 10px;
+	padding:0 10px 0 10px;
+}
+#login-form {
+	margin:20px 0 0 0;
+	padding:20px 0 0 0;
+}
+.login-label {
+	float:left;
+	height:45px;
+	width:30%;
+	font-size: 16px;
+	padding:0 0 0 20px;	
+}
+.login-field {
+	float:left;
+	height:45px;
+	width:55%;
+}
+.login-fild {
+	height:25px;
+	background:#fcd5dc;
+	border:1px solid #c61633;
+	width:230px;
+	padding-left:10px;
+}
+.login-box-links {
+	height:45px;
+	margin:20px 0 0 0;
+	text-align:center;
+}
+
+.btn-login {
+	background:url(../images/btn-red.jpg) repeat-x;
+	width:130px;
+	height:37px;
+	cursor:pointer;
+	border:none;
+	color:#ffffff;
+	-moz-border-radius: 6px;
+	-webkit-border-radius: 6px;
+	border-radius: 6px;
+	behavior: url('../styles/ie-css3.htc');	
+}
+/*Login form*/
+
+
